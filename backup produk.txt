@@ -1,0 +1,175 @@
+ <div class="album py-5 bg-light">
+    <div class="container">
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
+        <div class="col">
+          <div class="card shadow-sm h-100"> <img src="assets/img/KULKAS.jfif" class="card-img-top" alt="REDMI" width="100%" height="350">
+
+            <div class="card-body d-flex flex-column"> 
+              
+              <h5 class="card-title">Kulkas Side-by-Side Inovatif dengan Fitur Canggih (LG Instaview Model)</h5>
+              
+              <p class="card-text">Kulkas mewah dengan desain Side-by-Side modern dan warna gelap elegan. Dilengkapi teknologi InstaView Door-in-Door – cukup ketuk dua kali untuk melihat isi tanpa membuka pintu, menghemat energi dan menjaga kesegaran. Fitur dispenser air dan es terintegrasi menambah kenyamanan. Sempurna untuk dapur modern yang mengutamakan gaya dan fungsionalitas.</p>
+              
+              <p class="card-text fw-bold fs-5">Rp.5.000.000</p>
+
+              <div class="d-grid mt-auto"> 
+                <button type="button" class="btn btn-primary">Lihat Produk</button>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card shadow-sm h-100"> <img src="assets/img/KASUR.jfif" class="card-img-top" alt="REDMI" width="100%" height="350">
+
+            <div class="card-body d-flex flex-column"> 
+              
+              <h5 class="card-title">Kasur Spring Bed Single Premium dengan Desain Plush-Top</h5>
+              
+              <p class="card-text">Kasur individu (single) yang menawarkan kenyamanan optimal dengan lapisan atas Plush-Top berumbai yang tebal. Kombinasi warna putih dan biru gelap memberikan kesan bersih dan elegan. Dirancang untuk memberikan dukungan tulang belakang yang baik dan tidur malam yang nyenyak. Ideal untuk kamar tidur tunggal, asrama, atau kamar tamu.</p>
+              
+              <p class="card-text fw-bold fs-5">Rp.5.500.000</p>
+
+              <div class="d-grid mt-auto"> 
+                <button type="button" class="btn btn-primary">Lihat Produk</button>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card shadow-sm h-100"> <img src="assets/img/MEJA RIAS.jfif" class="card-img-top" alt="REDMI" width="100%" height="350">
+
+            <div class="card-body d-flex flex-column"> 
+              
+              <h5 class="card-title">Meja Rias Putih Multifungsi dengan Banyak Penyimpanan</h5>
+              
+              <p class="card-text">Meja rias minimalis berwarna putih cerah dengan desain fungsional. Dilengkapi cermin besar, rak-rak terbuka dan tertutup untuk kosmetik, serta laci penyimpanan tambahan. Termasuk bangku kecil berlapis busa yang nyaman. Solusi sempurna untuk menata riasan dan aksesoris Anda dengan rapi dan stylish di kamar tidur.</p>
+              
+              <p class="card-text fw-bold fs-5">Rp.4.500.000</p>
+
+              <div class="d-grid mt-auto"> 
+                <button type="button" class="btn btn-primary">Lihat Produk</button>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+          <div class="col">
+            <div class="card shadow-sm h-100"> <img src="assets/img/MEJA TV.jfif" class="card-img-top" alt="REDMI" width="100%" height="350">
+  
+              <div class="card-body d-flex flex-column"> 
+                
+                <h5 class="card-title">Meja TV Kayu Klasik Minimalis dengan Laci Penyimpanan</h5>
+                
+                <p class="card-text">KMeja TV bergaya minimalis klasik dengan finishing kayu alami yang hangat. Memiliki permukaan yang kokoh untuk menopang TV layar datar Anda, serta dilengkapi ruang terbuka untuk perangkat media (DVD player, konsol game) dan dua laci berdesain cantik untuk menyimpan remote, kabel, atau majalah. Menghadirkan sentuhan hangat dan rapi pada ruang tamu Anda.</p>
+                
+                <p class="card-text fw-bold fs-5">Rp.3.750.000</p>
+  
+                <div class="d-grid mt-auto"> 
+                  <button type="button" class="btn btn-primary">Lihat Produk</button>
+                </div>
+  
+              </div>
+            </div>
+          </div>
+
+        <div class="col">
+          <div class="card shadow-sm h-100"> <img src="assets/img/MEJA KERJA.jfif" class="card-img-top" alt="REDMI" width="100%" height="350">
+
+            <div class="card-body d-flex flex-column"> 
+              
+              <h5 class="card-title">Meja Kerja Sudut (L-Shape) Modern dan Ergonomis</h5>
+              
+              <p class="card-text">Kulkas mewah dengan desain Side-by-Side modern dan warna gelap elegan. Dilengkapi teknologi InstaView Door-in-Door – cukup ketuk dua kali untuk melihat isi tanpa membuka pintu, menghemat energi dan menjaga kesegaran. Fitur dispenser air dan es terintegrasi menambah kenyamanan. Sempurna untuk dapur modern yang mengutamakan gaya dan fungsionalitas.</p>
+              
+              <p class="card-text fw-bold fs-5">Rp.2.800.000</p>
+
+              <div class="d-grid mt-auto"> 
+                <button type="button" class="btn btn-primary">Lihat Produk</button>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card shadow-sm h-100"> <img src="assets/img/LEMARI.jfif" class="card-img-top" alt="REDMI" width="100%" height="350">
+
+            <div class="card-body d-flex flex-column"> 
+              
+              <h5 class="card-title">Lemari Pakaian 2 Pintu Minimalis dengan Laci Bawah</h5>
+              
+              <p class="card-text">Lemari pakaian (wardrobe) berdesain sederhana dan modern dengan warna kayu cerah. Memiliki dua pintu utama untuk menggantung pakaian dan dua laci tarik besar di bagian bawah untuk menyimpan pakaian lipat, selimut, atau aksesoris. Ukuran kompak namun fungsional, cocok untuk kamar tidur dengan ruang terbatas.</p>
+              
+              <p class="card-text fw-bold fs-5">Rp.2.500.000</p>
+
+              <div class="d-grid mt-auto"> 
+                <button type="button" class="btn btn-primary">Lihat Produk</button>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card shadow-sm h-100"> <img src="assets/img/SOFA.jfif" class="card-img-top" alt="REDMI" width="100%" height="350">
+
+            <div class="card-body d-flex flex-column"> 
+              
+              <h5 class="card-title">Sofa Tamu Tiga Dudukan Gaya Chesterfield Modern</h5>
+              
+              <p class="card-text">Sofa tiga dudukan berlapis kain abu-abu cerah dengan detail tufted (kancing) bergaya Chesterfield yang dimodernisasi. Bantalan empuk dan bantal tambahan memberikan kenyamanan maksimal. Kaki kayu tirus memberikan sentuhan retro modern. Pilihan tepat untuk menciptakan ruang tamu yang nyaman dan berkelas.</p>
+              
+              <p class="card-text fw-bold fs-5">Rp.8.500.000</p>
+
+              <div class="d-grid mt-auto"> 
+                <button type="button" class="btn btn-primary">Lihat Produk</button>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card shadow-sm h-100"> <img src="assets/img/RAK BUKU.jfif" class="card-img-top" alt="REDMI" width="100%" height="350">
+
+            <div class="card-body d-flex flex-column"> 
+              
+              <h5 class="card-title">Rak Buku Display Besar Putih Modular Serbaguna</h5>
+              
+              <p class="card-text">Rak penyimpanan / rak buku tinggi berwarna putih dengan desain modular dan banyak sekat kotak-kotak (cubbies). Menawarkan ruang display dan penyimpanan yang sangat besar untuk buku, koleksi, atau tanaman hias. Bagian bawah dilengkapi pintu tertutup untuk penyimpanan yang lebih tersembunyi. Cocok untuk ruang keluarga, kantor, atau perpustakaan pribadi.</p>
+              
+              <p class="card-text fw-bold fs-5">Rp.4.750.000</p>
+
+              <div class="d-grid mt-auto"> 
+                <button type="button" class="btn btn-primary">Lihat Produk</button>
+              </div>
+
+            </div>
+          </div>
+        </div>
+        
+          <div class="col">
+            <div class="card shadow-sm h-100"> <img src="assets/img/LAMPU.jfif" class="card-img-top" alt="REDMI" width="100%" height="350">
+  
+              <div class="card-body d-flex flex-column"> 
+                
+                <h5 class="card-title">Lampu Meja Kayu Lipat (Pleated) Gaya Korea/Japan</h5>
+                
+                <p class="card-text">Lampu meja dekoratif dengan shade (penutup lampu) berdesain lipatan (pleated) unik, memberikan pencahayaan hangat dan lembut. Stand dan alasnya terbuat dari kayu alami. Menghadirkan nuansa minimalis, tenang, dan cozy (nyaman) di meja samping tempat tidur, meja kerja, atau ruang tamu.</p>
+                
+                <p class="card-text fw-bold fs-5">Rp.1.450.000</p>
+  
+                <div class="d-grid mt-auto"> 
+                  <button type="button" class="btn btn-primary">Lihat Produk</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
